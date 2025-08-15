@@ -1,0 +1,20 @@
+{
+    "blogs": [
+        {
+            "id":1,
+            "title": "aliquet nec, imperdiet nec, leo",
+            "body": "a, dui. Cras pellentesque. Sed dictum. Proin eget odio. Aliquet",
+            "author": "Grant",
+            "date":"25/08/2001"
+
+        },
+        {
+            "id":2,
+            "title": "bibendum ullamcorper. Duis cursus, diam",
+            "body": "cursus vestibulum. Mauris magna. Duis dignissim tempor arcu",
+            "author": "Oren",
+            "date":"25/08/2001"
+
+        }
+    ]
+}
